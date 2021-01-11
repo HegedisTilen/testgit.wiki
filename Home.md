@@ -1,4 +1,4 @@
-## # Dogodki v Sloveniji
+## Dogodki v Sloveniji
 Spletna stran je namenjena prikazu vseh dogodkov v Sloveniji. Na vrhu strani pa je vsak dan predstavljen dogodek dneva. Vsak dogodek ima svojo sliko, če pa želite bolj podroben pogled na dogodek, pa lahko na njega kliknete in vas strani preusmeti na bolj podroben opis tega dogodka. Stran pa ima tudi zavihke, kjer so prikazani dogodki za šport in razno. Po želji se še lahko registrirate in nato prijavite.
 
 ## Iskanje
